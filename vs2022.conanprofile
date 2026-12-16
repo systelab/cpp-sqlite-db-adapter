@@ -8,3 +8,6 @@ compiler.runtime=dynamic
 
 [options]
 sqlite3mc/*:use_sqleet_legacy=True
+
+[platform_tool_requires]
+cmake/3.31
