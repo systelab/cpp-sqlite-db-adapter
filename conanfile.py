@@ -15,7 +15,7 @@ class DbSQLiteAdapterConan(ConanFile):
 	license = "MIT"
 	package_type = "static-library"
 	settings = "os", "compiler", "build_type", "arch"
-	exports_sources = "*", "!build*", "!*.yml", "!*.md", "!*.in", "!ci", "!.gitattributes", "!.gitignore", "!LICENSE"
+	exports_sources = "CMakeLists.txt", "src/**", "test/**", "cmake/**", "test_package/CMakeLists.txt", "test_package/DbSQLiteAdapterExample.cpp", "test_package/conanfile.py"
 
 	def requirements(self):
 		self.requires("db-adapter-interface/2.1.1", transitive_headers=True)
